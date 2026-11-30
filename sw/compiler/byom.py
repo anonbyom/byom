@@ -23,7 +23,7 @@ for _name, _res, _args in (
         ("byom_built_output", I64, [VP, I64, P(ctypes.c_uint16), I64, P(P(ctypes.c_float))]),
         ("byom_built_chunks", I64, [VP]), ("byom_built_chunk", I64, [VP, I64, P(I64), P(P(ctypes.c_uint8))]),
         ("byom_built_release_image", I64, [VP]), ("byom_built_named", I64, [VP, S, P(I64)]),
-        ("byom_built_values", I64, [VP, I64, P(ctypes.c_uint16), I64, P(ctypes.c_float)]),
+        ("byom_built_values", I64, [VP, I64, P(ctypes.c_uint16), I64, P(P(ctypes.c_float))]),
         ("byom_built_refresh_needs", I64, [VP, P(I64), I64, P(I64), I64]),
         ("byom_built_refresh_typed", I64, [VP, P(I64), I64, P(I64), P(VP), P(ctypes.c_int32), P(I64), P(I64), I64,
                                            WRITE, VP]),

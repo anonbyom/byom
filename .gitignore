@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
+hw/fpga/config/variants/
+hw/fpga/config/sidecars/
+sw/compiler/demo-out/
