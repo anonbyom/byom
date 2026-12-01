@@ -1,0 +1,12 @@
+base = "mainline"
+unit = "kan16_g5p3"
+clock_mhz = 330
+
+[parameters]
+LANES = 16
+VMEM_DEPTH = 262144
+VMEM_URAM_OREG = true
+MXU_COUNT = 1
+
+[floorplan]
+uram_read_columns = 0

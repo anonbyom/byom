@@ -1,0 +1,10 @@
+base = "mainline"
+unit = "gemmini_ws32"
+clock_mhz = 330
+
+[parameters]
+MXU_COUNT = 1
+
+[floorplan]
+xlu_slr = 1
+uram_read_columns = 0

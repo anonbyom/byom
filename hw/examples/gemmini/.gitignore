@@ -5,4 +5,5 @@ chisel/target/
 chisel/project/target/
 chisel/project/project/
 units/
-meshes/
+third_party/*
+!third_party/LICENSE

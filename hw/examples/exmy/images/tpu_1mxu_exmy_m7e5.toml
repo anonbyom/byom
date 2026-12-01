@@ -1,0 +1,6 @@
+base = "mainline"
+unit = "exmy_m7e5"
+clock_mhz = 330
+
+[parameters]
+MXU_COUNT = 1

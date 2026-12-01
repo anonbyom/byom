@@ -1,0 +1,15 @@
+sources = [
+    "examples/exmy/rtl/m7e5_add2_own.sv",
+    "examples/exmy/rtl/exmy.sv",
+]
+
+[shape]
+n_a = 2
+
+[operands]
+code_bits = 16
+w_bits = 16
+a_bits = 16
+push_natural = true
+prod_w = 17
+psum_w = 17

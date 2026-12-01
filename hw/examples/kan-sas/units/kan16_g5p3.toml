@@ -1,0 +1,24 @@
+sources = [
+    "examples/kan-sas/rtl/kan_g5p3_cfg.sv",
+    "examples/kan-sas/rtl/bspline_rom_g5p3.sv",
+    "examples/kan-sas/rtl/bspline_unit.sv",
+    "examples/kan-sas/rtl/kan_encode.sv",
+    "examples/kan-sas/rtl/nm_pe.sv",
+    "examples/kan-sas/rtl/kan_pe.sv",
+]
+
+[operands]
+code_bits = 8
+w_codes = 8
+w_bits = 64
+a_bits = 8
+w_twos = true
+prod_w = 16
+psum_w = 32
+
+[socket]
+matmul_queue_depth = 16
+tile_modes = true
+
+[reference]
+module = "test.mxu.kan_model"

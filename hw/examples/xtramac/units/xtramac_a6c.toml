@@ -1,0 +1,25 @@
+# XtraMAC design a's 6c MAC, K tiles summed with its bf16_add.
+sources = [
+    "examples/xtramac/rtl/xtramac_a6c_cfg.sv",
+    "examples/xtramac/third_party/dsp_usage.v",
+    "examples/xtramac/third_party/bf16_mul_2lane.v",
+    "examples/xtramac/third_party/bf16_add.v",
+    "examples/xtramac/rtl/xtramac_fabric.sv",
+]
+
+[shape]
+n_w = 2
+
+[operands]
+code_bits = 16
+w_bits = 16
+a_bits = 16
+push_natural = true
+prod_w = 16
+psum_w = 16
+
+[socket]
+tile_modes = true
+
+[reference]
+module = "test.mxu.xtramac_model"

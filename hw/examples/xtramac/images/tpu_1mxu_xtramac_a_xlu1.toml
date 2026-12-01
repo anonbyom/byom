@@ -1,0 +1,10 @@
+# XtraMAC design a, K tiles summed in BYOM's FP32 accumulator.
+base = "mainline"
+unit = "xtramac_a6c_accfp32"
+clock_mhz = 330
+
+[parameters]
+MXU_COUNT = 1
+
+[floorplan]
+xlu_slr = 1
