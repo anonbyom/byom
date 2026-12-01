@@ -1,13 +1,12 @@
 import ctypes
 import json
-import os
 import time
 from pathlib import Path
 
 import numpy as np
 
 
-L = ctypes.CDLL(os.environ.get("LIBBYOM_SO") or str(Path(__file__).resolve().parent / "libbyom.so"))
+L = ctypes.CDLL(str(Path(__file__).resolve().parent / "libbyom.so"))
 P, I64, S, VP = ctypes.POINTER, ctypes.c_int64, ctypes.c_char_p, ctypes.c_void_p
 WRITE = ctypes.CFUNCTYPE(ctypes.c_int, VP, I64, P(ctypes.c_uint16), I64, I64)
 for _name, _res, _args in (

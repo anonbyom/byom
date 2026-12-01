@@ -22,7 +22,7 @@ BYOM_TARGET=images/4d11aa61ab0f-a8e0.xclbin.json BYOM_QUANT=mxfp4 python torchtp
 ```
 
 The first runs an unmodified timm model on the card against the host. The second compiles an nn.Module and prints
-the timing model's cycles, with no card. `images/images.toml` lists the released xclbins.
+the timing model's cycles, with no card. `images/images.toml` says which XCLBIN is which unit.
 
 | Variable | |
 |---|---|
