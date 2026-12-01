@@ -6,3 +6,6 @@ hw/fpga/config/sidecars/
 sw/compiler/demo-out/
 sw/runtime/hlo-opt
 sw/runtime/images/*.xclbin
+hw/docs/
+sw/compiler/test/
+sw/scripts/
