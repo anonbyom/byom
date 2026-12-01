@@ -9,3 +9,5 @@ pip install numpy pyslang
 (cd ../hw && python3 tools/byom/integrate.py tpu_1mxu_dsp_int4)
 cd compiler && python3 demo.py
 ```
+
+Running models on the card: `runtime/README.md`.

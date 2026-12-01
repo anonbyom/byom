@@ -4,3 +4,5 @@ __pycache__/
 hw/fpga/config/variants/
 hw/fpga/config/sidecars/
 sw/compiler/demo-out/
+sw/runtime/hlo-opt
+sw/runtime/images/*.xclbin

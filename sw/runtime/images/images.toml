@@ -1,0 +1,79 @@
+# The released XCLBINs: images/<xclbin>.xclbin, built from hw/'s configuration <image> at <clock> MHz.
+
+[dsp-int4]
+unit = "BYOM's DSP PE, INT4, 2 MXUs"
+xclbin = "bd7da675275c-8ea7"
+image = "tpu_2mxu_dsp_int4"
+clock = 320.1
+
+[dsp-mxfp4]
+unit = "BYOM's DSP PE, MXFP4, 2 MXUs"
+xclbin = "4d11aa61ab0f-a8e0"
+image = "tpu_2mxu_dsp_mxfp4"
+clock = 323.5
+
+[ultra-dsp-1valu]
+unit = "Ultra-DSP, W4A4, 2x4 PE, 2 MXUs, one VALU slot"
+xclbin = "b7eb5213eb55-ced2"
+image = "tpu_2mxu_udsp_w4a4_2x4_1valu"
+clock = 333.2
+
+[ultra-dsp]
+unit = "Ultra-DSP, W4A4, 2x4 PE, 2 MXUs"
+xclbin = "f6d2eb15239d-623b"
+image = "tpu_2mxu_udsp_w4a4_2x4"
+clock = 325.2
+
+[gemmini-ws]
+unit = "Gemmini 32x32, weight-stationary"
+xclbin = "39333c28d899-0642"
+image = "tpu_1mxu_gemmini_ws32"
+clock = 321.5
+
+[gemmini-os]
+unit = "Gemmini 32x32, output-stationary"
+xclbin = "977fcf73e316-2b2d"
+image = "tpu_1mxu_gemmini_os32"
+clock = 320.3
+
+[gemmini-ws-os]
+unit = "Gemmini 32x32, both dataflows"
+xclbin = "da984cf5dfb7-be07"
+image = "tpu_1mxu_gemmini_wsos32"
+clock = 246.3
+
+[kan-sas-2]
+unit = "KAN-SAs, 16 lanes, 2 engines"
+xclbin = "896f2d3bf4f1-3e6c"
+image = "tpu_2mxu_kan16_g5p3"
+clock = 330.0
+
+[kan-sas-1]
+unit = "KAN-SAs, 16 lanes, 1 engine"
+xclbin = "f7747e3860c3-7e7e"
+image = "tpu_1mxu_kan16_g5p3"
+clock = 329.2
+
+[kan-conventional]
+unit = "conventional systolic array, 16 lanes (KAN-SAs' baseline)"
+xclbin = "48589360a6d6-2841"
+image = "tpu_1mxu_kanconv16_g5p3_xlu1"
+clock = 330.0
+
+[xtramac]
+unit = "XtraMAC"
+xclbin = "c71089bcfb80-bbc6"
+image = "tpu_1mxu_xtramac_a_xlu1"
+clock = 314.4
+
+[exmy]
+unit = "ExMy M7E5, 2-stage adder"
+xclbin = "564b520df1f5-16d6"
+image = "tpu_1mxu_exmy_m7e5_add2_xlu1"
+clock = 221.9
+
+[exmy-own-acc]
+unit = "ExMy M7E5, 2-stage adder, accumulating in ExMy"
+xclbin = "ad98368e6d80-4936"
+image = "tpu_1mxu_exmy_m7e5_add2_xlu1_own"
+clock = 285.3

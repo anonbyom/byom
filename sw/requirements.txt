@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+torch_tpu==0.2.0
+libtpu==0.0.50
+jax==0.10.0
+jaxlib==0.10.0
+numpy==2.5.4
+ml_dtypes==0.6.0
+timm==1.0.31
