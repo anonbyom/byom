@@ -224,7 +224,7 @@ def sink_reshapes_through_bias(module, ir, hlo):
             Ys, rs = shape_of(ir, Y), shape_of(ir, op.results[0])
             dims = list(ir.DenseI64ArrayAttr(bc.attributes["broadcast_dimensions"]))
             if dims != [len(rs) - 1] or len(shape_of(ir, b)) != 1 or Ys[-1] != rs[-1] or len(Ys) == len(rs) == 1:
-                continue        # (a reshape keeping the minor dim either way: torch's patchify grid [1, 14, 14, D])
+                continue
             with ir.InsertionPoint(op), op.location:
                 wide = hlo.BroadcastInDimOp(Y.type, b, [len(Ys) - 1])
                 pair = [Y, wide.result] if i == 0 else [wide.result, Y]
@@ -430,7 +430,7 @@ def host_prologue(text, ir, mlir, host_args=(), inputs=None):
                 host.add(a)
                 wonly.add(a)
         args_of = {a: frozenset() if is_integer(ir, a.type) else frozenset([a.arg_number]) for a in entry.arguments}
-        ints = {a for a in entry.arguments if is_index(ir, a.type)} | set(index)       # (values of integer inputs)
+        ints = {a for a in entry.arguments if is_index(ir, a.type)} | set(index)
         weight_args = frozenset(host_args) | (frozenset() if inputs is None else frozenset(a.arg_number 
             for a in entry.arguments) - set(inputs))
         moved, keep = set(), []
@@ -528,7 +528,7 @@ def host_prologue(text, ir, mlir, host_args=(), inputs=None):
         with ir.InsertionPoint(ret), ret.location:
             ir.Operation.create("func.return", operands=outs)
         ret.erase()
-        _erase_unused(entry)        # (what the device computes: the host program then reads only what it needs)
+        _erase_unused(entry)
         ftype = ir.FunctionType(ir.TypeAttr(main.attributes["function_type"]).value)
         main.attributes["function_type"] = ir.TypeAttr.get(ir.FunctionType.get(ftype.inputs, [v.type for v in outs]))
         if "res_attrs" in main.attributes:
@@ -1529,7 +1529,7 @@ def qdq_dots(module, ir, hlo, a_codes, w_codes, w_optional=False):
                         out.type, ir.FloatAttr.get(oet, f[2]))).result).result
                 elif f is not None and f[2] is not None:
                     scale, kept = f[2], [(k_, d) for k_, d in enumerate(f[3]) if d in to_out[side]]
-                    if len(kept) < len(f[3]):       # (its size-1 dims along the contraction dropped)
+                    if len(kept) < len(f[3]):
                         shape = [shape_of(ir, scale)[k_] for k_, _ in kept]
                         scale = hlo.ReshapeOp(ir.RankedTensorType.get(shape, ir.RankedTensorType(scale.type).element_type),
                                               scale).result

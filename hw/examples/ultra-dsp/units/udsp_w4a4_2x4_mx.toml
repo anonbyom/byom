@@ -1,0 +1,11 @@
+# Ultra-DSP W4A4 2x4 multiplier with E8M0 microscaling
+sources = ["examples/ultra-dsp/rtl/udsp_pe_w4a4_2x4.sv", "rtl/mxu/pe/add_int.sv"]
+
+[shape]
+n_w = 2
+n_a = 4
+
+[operands]
+push_natural = true
+mx = true
+acc_fp32 = true

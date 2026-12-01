@@ -1,0 +1,10 @@
+# Two Ultra-DSP W4A4 2x4 MXUs with E8M0 microscaling
+base = "mainline"
+unit = "udsp_w4a4_2x4_mx"
+clock_mhz = 330
+
+[parameters]
+MXU_COUNT = 2
+
+[floorplan]
+xlu_slr = 1

@@ -1,0 +1,8 @@
+# Two Ultra-DSP W4A4 2x4 MXUs and one VALU.
+base = "mainline"
+unit = "udsp_w4a4_2x4"
+undefines = ["VALU2"]
+clock_mhz = 350
+
+[parameters]
+MXU_COUNT = 2
