@@ -17,8 +17,8 @@ source env.sh
 ## Run
 
 ```sh
-BYOM_XCLBIN=images/4d11aa61ab0f-a8e0.xclbin BYOM_QUANT=mxfp4 python torchtpu/examples/timm_model.py deit_small_patch16_224
-BYOM_TARGET=images/4d11aa61ab0f-a8e0.xclbin.json BYOM_QUANT=mxfp4 python torchtpu/run_model.py compile MODEL.py:CLASS
+BYOM_XCLBIN=images/dsp-mxfp4.xclbin BYOM_QUANT=mxfp4 python torchtpu/examples/timm_model.py deit_small_patch16_224
+BYOM_TARGET=images/dsp-mxfp4.xclbin.json BYOM_QUANT=mxfp4 python torchtpu/run_model.py compile MODEL.py:CLASS
 ```
 
 The first runs an unmodified timm model on the card against the host. The second compiles an nn.Module and prints
